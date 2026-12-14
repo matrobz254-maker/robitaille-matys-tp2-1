@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Eater&display=swap");
+
+img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.cache {
+  display: none;
+}
+
+.zone-secrete {
+  position: absolute;
+  top: 150px;
+  left: 1160px;
+  width: 10%;
+  height: 7%;
+
+  cursor: pointer;
+}
+
+.formule-mur {
+  display: none;
+
+  background-color: rgba(0, 0, 0, 0.95);
+  border: 2px solid #913838;
+  border-radius: 8px;
+  padding: 30px;
+
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 500px;
+  width: 85%;
+
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+}
+
+h1 {
+  background: radial-gradient(circle, #468d4b, #16b330);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size: 40px;
+}
+
+p {
+  color: #fd0909;
+  margin-top: 0;
+  text-align: center;
+  font-family: "Eater", cursive;
+  font-size: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #21262d;
+  color: #58a6ff;
+  border: 1px solid #58a6ff;
+  padding: 12px 24px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-fermer {
+  display: inline-block;
+  color: #f8f8f8;
+  cursor: pointer;
+  font-size: 0.9em;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+#objet-clique:checked ~ .formule-mur {
+  display: block;
+}
+.code {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 100px;
+  width: 100px;
+}
+.chrono {
+  border: none;
+  pointer-events: none;
+
+  position: fixed;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 100px;
+  height: auto;
+}
+
+#chrono {
+  border: none;
+  pointer-events: none;
+  position: fixed;
+  left: 20px;
+  top: 50%;
+}
+
+.formulaire {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.code {
+  position: absolute;
+  right: 100px;
+  top: 0px;
+  width: 200px;
+  height: 50px;
+}
+.cachee {
+  display: none;
+}
+.porte-patio {
+  position: absolute;
+  background-color: red;
+  cursor: pointer;
+}
+.porte-patio {
+  display: none;
+
+  background-color: rgba(0, 0, 0, 0.95);
+  border: 2px solid #913838;
+  border-radius: 8px;
+  padding: 30px;
+
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 500px;
+  width: 85%;
+
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+}
+#clique:checked ~ .porte-patio {
+  display: block;
+}
+.submit {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  right: -300px;
+}
+
+h1 {
+  background: radial-gradient(circle, #e7ad0e, #ffe601);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size: 30px;
+  font-family: "Eater", cursive;
+}

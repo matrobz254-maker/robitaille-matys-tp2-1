@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Eater&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-family: "Eater", Courier, monospace;
+  position: absolute;
+  top: 10%;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.arriere-plan {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+img {
+  filter: blur(20px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.s {
+  background-color: rgba(210, 20, 20, 0.85);
+  border: 2px solid rgba(210, 20, 20, 0.85);
+  border-radius: 10px;
+  padding: 45px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 0 25px rgba(0, 255, 170, 0.1);
+  text-align: center;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  height: 60vh;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #f1f1f1;
+  border-bottom: 4px solid #cdd2d8;
+  padding-bottom: 15px;
+  text-align: center;
+  font-family: "Eater", Courier, monospace;
+}
+
+p {
+  line-height: 1.6;
+  background-color: white;
+  color: #000000;
+  font-family: "Arial", Courier, monospace;
+}
+
+.btn-compris {
+  display: inline-block;
+  background-color: #fbfcfd;
+  color: #ab1010;
+  border: 2px solid #af1a1a;
+  padding: 24px 48px;
+  margin: 20px;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 2em;
+}
+
+.btn-compris:hover {
+  background-color: #e81308;
+  color: #0d1117;
+}

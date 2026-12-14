@@ -1,0 +1,217 @@
+@import url("https://fonts.googleapis.com/css2?family=Eater&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+p {
+  color: #f9f6f6;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.cache {
+  display: none;
+}
+
+.zone-secrete {
+  position: absolute;
+
+
+  top: 140px;
+  left: 215px;
+  width: 4%;
+  height: 5%;
+
+  cursor: pointer;
+}
+
+.mirroir {
+  display: none;
+
+  background-color: rgba(22, 27, 34, 0.95);
+  border: 2px solid #cf3030;
+  border-radius: 8px;
+  padding: 30px;
+
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 500px;
+  width: 85%;
+
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+}
+h1 {
+  background: radial-gradient(circle, #468d4b, #16b330);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-size: 30px;
+  font-family: "Eater", cursive;
+}
+h2 {
+  color: #fd0909;
+  margin-top: 0;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #21262d;
+  color: #58a6ff;
+  border: 1px solid #58a6ff;
+  padding: 12px 24px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn-fermer {
+  display: inline-block;
+  color: #f8f8f8;
+  cursor: pointer;
+  font-size: 0.9em;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+#objet-clique:checked ~ .mirroir {
+  display: block;
+}
+
+.cachee {
+  display: none;
+}
+
+.autre-zone {
+  position: absolute;
+
+  top: 1200px;
+  left: 2275px;
+  width: 5%;
+  height: 5%;
+  
+
+  cursor: pointer;
+}
+
+.sous-le-lit {
+  display: none;
+  background-color: rgba(0, 0, 0, 0.95);
+  border: 2px solid #cf3030;
+  border-radius: 2px;
+  padding: 15px;
+
+  position: absolute;
+  top: 300px;
+  left: 100px;
+  right: 0px;
+  margin: 0 auto;
+  max-width: 500px;
+  height: 100px;
+  width: 50%;
+}
+
+#cliquess:checked ~ .sous-le-lit {
+  display: block;
+}
+
+.cacheee {
+  display: none;
+}
+
+.zone {
+  position: absolute;
+
+  top: 725px;
+  left: 1325px;
+  width: 300px;
+  height: 130px;
+  width: 5%;
+  height: 5%;
+
+  cursor: pointer;
+}
+
+.ses-poches {
+  display: none;
+
+  background-color: rgba(22, 27, 34, 0.95);
+  border: 2px solid #cf3030;
+  border-radius: 4px;
+  padding: 30px;
+
+  position: absolute;
+
+  left: 0px;
+  right: 0px;
+  top: 100px;
+  margin: 0 auto;
+  max-width: 500px;
+  height: 300px;
+  width: 55%;
+
+  background-image: url("/projet-tim.html/assets/img/carte_avertissement.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+#cliques:checked ~ .ses-poches {
+  display: block;
+}
+
+.btn-2 {
+  text-align: center;
+  font-size: 15px;
+  width: 10%;
+  height: 10%;
+  position: absolute;
+  display: block;
+  color: red;
+  font-family: Eater;
+  z-index: 1;
+  background-color: black;
+  top:300px;
+
+  background-color: #fbfcfd;
+  color: #ab1010;
+  border: 2px solid #af1a1a;
+  padding: 24px 48px;
+  margin: 20px;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.btn:hover {
+  background-color: #e81308;
+  color: #0d1117;
+}
